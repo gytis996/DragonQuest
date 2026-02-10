@@ -8,7 +8,7 @@
 }
 
 .error {
-  color: red;
+  color: var(--danger);
   font-weight: bold;
 }
 
