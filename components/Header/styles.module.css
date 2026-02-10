@@ -1,0 +1,118 @@
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 50px;
+  background-image: linear-gradient(to right, rgb(24, 21, 21), rgb(94, 18, 18));
+  border-bottom: 1px solid #222;
+  position: relative;
+}
+
+.logo {
+  font-size: 24px;
+  font-weight: 900;
+  color: #fff;
+  letter-spacing: 2px;
+}
+
+.logo span {
+  color: #ff4b4b;
+  margin-left: 6px;
+}
+
+.navList {
+  display: flex;
+  list-style: none;
+  gap: 30px;
+  align-items: center;
+}
+
+.navList ul {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.navList ul li {
+  position: relative;
+}
+
+.navList a {
+  text-decoration: none;
+  color: #ddd;
+  font-size: 16px;
+  font-weight: 600;
+  position: relative;
+  padding: 5px 0;
+  transition: 0.3s ease;
+}
+
+.navList a:hover::after {
+  width: 100%;
+}
+
+.burgerBtn {
+  all: unset;
+  width: 2rem;
+  cursor: pointer;
+  display: none;
+}
+
+.burgerBtn img {
+  width: 100%;
+}
+
+.overlay {
+  background-color: rgba(0, 0, 0, 0.9);
+  width: 100%;
+  height: calc(100vh - 120px);
+  position: absolute;
+  transition: 0.3s;
+}
+
+.overlayPosition {
+  transform: translateY(0);
+}
+
+.overlayPositionHidden {
+  transform: translateX(-100%);
+  opacity: 0;
+  pointer-events: none;
+}
+
+.mobileNav {
+  display: flex;
+  flex-direction: column;
+  padding-top: 100px;
+  align-items: center;
+}
+
+.mobileNav ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 25px;
+  padding: 0;
+}
+
+.mobileNav a {
+  color: #fff;
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+@media (max-width: 768px) {
+  .header {
+    padding: 20px 20px;
+  }
+
+  .burgerBtn {
+    display: block;
+  }
+
+  .navList {
+    display: none;
+  }
+}

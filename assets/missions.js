@@ -1,0 +1,61 @@
+export const missionsData = [
+  { id: 1, title: "Catch a falling star", reward: 50, isCompleted: false },
+  { id: 2, title: "Travel inside a dream", reward: 80, isCompleted: false },
+  {
+    id: 3,
+    title: "Map the edge of the world",
+    reward: 120,
+    isCompleted: false,
+  },
+  {
+    id: 4,
+    title: "Enter the underworld and return",
+    reward: 150,
+    isCompleted: false,
+  },
+  {
+    id: 5,
+    title: "Collect seven lies from seven kings",
+    reward: 200,
+    isCompleted: false,
+  },
+  {
+    id: 6,
+    title: "Defeat a monster that cannot be killed",
+    reward: 100,
+    isCompleted: false,
+  },
+  { id: 7, title: "Climb the world tree", reward: 150, isCompleted: false },
+  { id: 8, title: "Find the lost city", reward: 100, isCompleted: false },
+  {
+    id: 9,
+    title: "Solve the riddle of the ancient texts",
+    reward: 100,
+    isCompleted: false,
+  },
+  { id: 10, title: "Hunt the shadow stag", reward: 120, isCompleted: false },
+  {
+    id: 11,
+    title: "Retrieve a hero's lost name",
+    reward: 150,
+    isCompleted: false,
+  },
+  {
+    id: 12,
+    title: "Prove yourself to a phoenix",
+    reward: 100,
+    isCompleted: false,
+  },
+  {
+    id: 13,
+    title: "Repair a tear in reality",
+    reward: 100,
+    isCompleted: false,
+  },
+  {
+    id: 14,
+    title: "Find the library that appears only once every 100 years",
+    reward: 100,
+    isCompleted: false,
+  },
+];
