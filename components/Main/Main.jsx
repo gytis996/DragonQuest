@@ -19,15 +19,15 @@ const Main = () => {
   const visibleMissions = missions.filter((m) => !m.isCompleted).slice(0, 5);
 
   const completeMission = (id) => {
-    setMissions((prev) =>
-      prev.map((m) => {
-        if (m.id === id && !m.isCompleted) {
-          setMoney((prevMoney) => prevMoney + m.reward);
-          return { ...m, isCompleted: true };
-        }
-        return m;
-      }),
-    );
+    const mission = missions.find((m) => m.id === id);
+    setMoney(money + mission.reward);
+    const updatedMissions = missions.map((m) => {
+      if (m.id === id) {
+        return { ...m, isCompleted: true };
+      }
+      return m;
+    });
+    setMissions(updatedMissions);
   };
 
   const buyPower = (title, price) => {
